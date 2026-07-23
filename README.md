@@ -2,6 +2,7 @@
 
 A partial clone of [enterprise.accredian.com](https://enterprise.accredian.com/), built for the
 Full Stack Developer Intern assignment.
+**Live Demo:** https://accredian-rho-nine.vercel.app/
 
 ## Setup instructions
 
@@ -9,8 +10,6 @@ Full Stack Developer Intern assignment.
 npm install
 npm run dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000).
 
 To build for production:
 
